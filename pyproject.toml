@@ -3,10 +3,21 @@ name = "SemDB"
 version = "0.1.0"
 description = "Semantic Word Database"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "nltk>=3.9.2",
     "numpy>=2.3.5",
     "torch>=2.9.1",
     "transformers>=4.57.3",
+]
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Debaditya Malakar", email = "your-email@example.com"}
+]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
 ]
